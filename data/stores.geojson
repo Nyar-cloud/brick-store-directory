@@ -1842,7 +1842,7 @@
     "opening_date": null,
     "opened": null,
     "closed_on": null,
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "5000 Highway 7 East, Unit 2283B, Markham L3R 4M9, Canada",
     "phone": null,
     "services": "bam, pab",
@@ -1898,7 +1898,7 @@
     "opening_date": null,
     "opened": "2026-11-06",
     "closed_on": null,
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "100 City Centre Dr, Level 2, Mississauga L5B 2C9, Canada",
     "phone": "905-270-7771",
     "services": null,
@@ -25166,7 +25166,7 @@
     "opening_date": null,
     "opened": null,
     "closed_on": null,
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "Forum Coimbra, Av. José Bonifácio de Andrada e Silva, 1. Santa Clara. 3040-389, Coimbra 3040-389, Portugal",
     "phone": "+351 239 120 345",
     "services": null,
@@ -25766,6 +25766,34 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     50.213675,
+     26.227572
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-store-al-shubaily-grand-mall-certified-store-al",
+    "name": "LEGO® Store Al Shubaily Grand Mall (Certified Store)",
+    "name_local": null,
+    "city": "Al Khobar",
+    "country": "Saudi Arabia",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": "2026-11-04",
+    "closed_on": null,
+    "stamps": "yes",
+    "address": "Al Shubaily Grand Mall, King Fahd Bin Abdulaziz Road, Al Hamra, Al Khobar 34628, Saudi Arabia",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-store-al-shubaily-grand-mall-certified-store-al"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      50.12021,
      26.29665
     ]
@@ -25843,6 +25871,62 @@
     "phone": "+966 12 670 3903",
     "services": "bam, pab",
     "url": "https://brickstorestamps.com/stores/store-lego-store-red-sea-mall-as-of-updating-this-list-this-store-no-longer-has-stamps"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.171655,
+     21.773127
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-store-village-mall-certified-store-dschidda",
+    "name": "LEGO® Store Village Mall (Certified Store)",
+    "name_local": null,
+    "city": "Jeddah",
+    "country": "Saudi Arabia",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": null,
+    "closed_on": null,
+    "stamps": "unknown",
+    "address": "Village Mall, Prince Talal Bin Mansour Rd, Al Asalah, Jeddah, Saudi Arabia",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-store-village-mall-certified-store-dschidda"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.111322,
+     21.663735
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-store-westfield-mall-certified-store-dschidda",
+    "name": "LEGO® Store Westfield Mall (Certified Store)",
+    "name_local": null,
+    "city": "Jeddah",
+    "country": "Saudi Arabia",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": null,
+    "closed_on": null,
+    "stamps": "unknown",
+    "address": "Westfield Mall, King Abdulaziz Branch Rd, Al Mohammadiyyah, Jeddah, Saudi Arabia",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-store-westfield-mall-certified-store-dschidda"
    }
   },
   {
@@ -26263,6 +26347,34 @@
     "phone": null,
     "services": null,
     "url": "https://brickstorestamps.com/stores/store-c-lego-holiday-pop-up-westgate-singapur"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8208,
+     1.305
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-pop-up-store-tanglin-mall-singapur",
+    "name": "LEGO® Pop-up Store Tanglin Mall",
+    "name_local": null,
+    "city": "Singapore",
+    "country": "Singapore",
+    "type": "popup",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": null,
+    "closed_on": null,
+    "stamps": "yes",
+    "address": "Tanglin Mall, #01-123, 163 Tanglin Road, Singapore 247933, Singapore",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-pop-up-store-tanglin-mall-singapur"
    }
   },
   {
@@ -28638,7 +28750,7 @@
     "opening_date": null,
     "opened": null,
     "closed_on": null,
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "Fener Mah. Tekelioğlu Cad. Terracity AVM No:55-127A, 2.Kat, Muratpaşa, Antalya, Turkey",
     "phone": null,
     "services": "bam, pab",
@@ -28694,7 +28806,7 @@
     "opening_date": null,
     "opened": null,
     "closed_on": null,
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "Acıbadem, Akasya Alışveriş Merkezi, Çeçen Sokağı No:25 -1. Kat, Üsküdar, Istanbul 34660, Turkey",
     "phone": "0216 629 40 98",
     "services": "bam, pab",

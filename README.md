@@ -1,10 +1,10 @@
 # Brick Store Directory
 
-An open list of every LEGO® store we know of: **1250 stores** in **59 countries**, 1218 of them open, 2 opening soon, 30 closed.
+An open list of every LEGO® store we know of: **1254 stores** in **59 countries**, 1222 of them open, 2 opening soon, 30 closed.
 
 These are the raw files. The living version, with photos of every stamp, search, a map and the people collecting them, is at [brickstorestamps.com](https://brickstorestamps.com).
 
-Last change **2026-11-16**. The list is rebuilt every Monday; [CHANGELOG.md](CHANGELOG.md) records what moved.
+Last change **2026-11-23**. The list is rebuilt every Monday; [CHANGELOG.md](CHANGELOG.md) records what moved.
 
 ## What is in here
 
@@ -12,7 +12,7 @@ Last change **2026-11-16**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 | --- | --- |
 | [`data/stores.json`](data/stores.json) | All stores, one JSON array, the canonical form |
 | [`data/stores.csv`](data/stores.csv) | The same list as CSV, ready for spreadsheets and My Maps |
-| [`data/stores.geojson`](data/stores.geojson) | The 1243 stores with coordinates, drawn as a map by GitHub itself |
+| [`data/stores.geojson`](data/stores.geojson) | The 1247 stores with coordinates, drawn as a map by GitHub itself |
 | [`stores/`](stores/) | One readable page per country |
 | [`stores/closed.md`](stores/closed.md) | Every store that has shut down, newest first |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed, week by week |
@@ -25,7 +25,7 @@ Last change **2026-11-16**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 | North America | 220 |
 | Central America | 5 |
 | South America | 45 |
-| Asia | 707 |
+| Asia | 711 |
 | Asia/Europe | 15 |
 | Africa | 8 |
 | Oceania | 34 |
@@ -77,9 +77,9 @@ Last change **2026-11-16**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 | [Portugal](stores/portugal.md) | 5 | 5 | 0 | 0 |
 | [Qatar](stores/qatar.md) | 4 | 4 | 0 | 0 |
 | [Romania](stores/romania.md) | 13 | 13 | 0 | 0 |
-| [Saudi Arabia](stores/saudi-arabia.md) | 9 | 9 | 0 | 0 |
+| [Saudi Arabia](stores/saudi-arabia.md) | 12 | 12 | 0 | 0 |
 | [Serbia](stores/serbia.md) | 2 | 1 | 0 | 1 |
-| [Singapore](stores/singapore.md) | 22 | 15 | 0 | 7 |
+| [Singapore](stores/singapore.md) | 23 | 16 | 0 | 7 |
 | [Slovenia](stores/slovenia.md) | 1 | 1 | 0 | 0 |
 | [South Africa](stores/south-africa.md) | 7 | 7 | 0 | 0 |
 | [South Korea](stores/south-korea.md) | 26 | 26 | 0 | 0 |

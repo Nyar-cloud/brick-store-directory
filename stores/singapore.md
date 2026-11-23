@@ -1,6 +1,6 @@
 # LEGO Stores in Singapore
 
-22 stores on record, 15 open, 7 closed.
+23 stores on record, 16 open, 7 closed.
 
 See [Singapore on Brick Passport](https://brickstorestamps.com/explore/stores/list/asia/singapore) for the stamps collected in these stores.
 
@@ -13,6 +13,7 @@ See [Singapore on Brick Passport](https://brickstorestamps.com/explore/stores/li
 | [LEGO® Holiday Pop-up Junction 8](https://brickstorestamps.com/stores/store-c-lego-holiday-pop-up-junction-8-singapur) | Singapore | Level 2 Atrium A, Junction 8, 9 Bishan Place, Singapore 579837, Singapore | Pop-up, ended 2024 | Yes | – | [map](https://www.openstreetmap.org/?mlat=1.3504&mlon=103.8488#map=17/1.3504/103.8488) |
 | [LEGO® Holiday Pop-up Plaza Singapura](https://brickstorestamps.com/stores/store-c-lego-holiday-pop-up-plaza-singapura-singapur) | Singapore | Main Atrium, Plaza Singapura, 68 Orchard Rd, Singapore 238839, Singapore | Pop-up, ended 2024 | Yes | – | [map](https://www.openstreetmap.org/?mlat=1.3007&mlon=103.8452#map=17/1.3007/103.8452) |
 | [LEGO® Holiday Pop-up Westgate](https://brickstorestamps.com/stores/store-c-lego-holiday-pop-up-westgate-singapur) | Singapore | Westgate, 3 Gateway Dr, Singapore 608532, Singapore | Pop-up, ended 2024 | Yes | – | [map](https://www.openstreetmap.org/?mlat=1.3343&mlon=103.7427#map=17/1.3343/103.7427) |
+| [LEGO® Pop-up Store Tanglin Mall](https://brickstorestamps.com/stores/store-c-lego-pop-up-store-tanglin-mall-singapur) | Singapore | Tanglin Mall, #01-123, 163 Tanglin Road, Singapore 247933, Singapore | Pop-up (2026-11-19) | Yes | – | [map](https://www.openstreetmap.org/?mlat=1.305&mlon=103.8208#map=17/1.305/103.8208) |
 | [LEGO® Santa's Toy Factory](https://brickstorestamps.com/stores/store-c-lego-santa-s-toy-factory-singapur) | Singapore | Civic Plaza, Ngee Ann City, 391 Orchard Road, Singapore 238872, Singapore | Pop-up (2026-11-13 to 2026-12-22) | Yes | – | [map](https://www.openstreetmap.org/?mlat=1.3026&mlon=103.8343#map=17/1.3026/103.8343) |
 | [LEGO® Store Compass One (Certified Store)](https://brickstorestamps.com/stores/store-lego-store-compass-one-certified-store) | Singapore | 1 Sengkang Square #03-08/09, Compass One, Singapore 545078, Singapore | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=1.3923953&mlon=103.895119#map=17/1.3923953/103.895119) |
 | [LEGO® Store ION (Certified Store)](https://brickstorestamps.com/stores/store-lego-store-ion-certified-store-have-stamps-have-stamps) | Singapore | 2 Orchard Turn #04-15 ION Orchard, Singapore 238801, Singapore | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=1.3045543&mlon=103.8326426#map=17/1.3045543/103.8326426) |
@@ -29,4 +30,4 @@ See [Singapore on Brick Passport](https://brickstorestamps.com/explore/stores/li
 | [LEGO® Store Tampines Mall (Certified Store)](https://brickstorestamps.com/stores/store-lego-store-tampines-mall-certified-store-have-stamps) | Singapore | 4 Tampines Central 5, #03-20/21 Tampines Mall, Singapore 529510, Singapore | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=1.35281&mlon=103.94486#map=17/1.35281/103.94486) |
 | [The LEGO® Shophouse Experience](https://brickstorestamps.com/stores/store-c-the-lego-shophouse-experience-singapur) | Singapore | Design Orchard, 250 Orchard Rd, Singapore 238905, Singapore | Pop-up, ended 2026 | Yes | – | [map](https://www.openstreetmap.org/?mlat=1.28992&mlon=103.85191#map=17/1.28992/103.85191) |
 
-Last change 2026-11-16. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
+Last change 2026-11-23. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
