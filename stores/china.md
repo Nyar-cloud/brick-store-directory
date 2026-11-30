@@ -1,6 +1,6 @@
 # LEGO Stores in China
 
-480 stores on record, 479 open, 1 closed.
+481 stores on record, 480 open, 1 closed.
 
 See [China on Brick Passport](https://brickstorestamps.com/explore/stores/list/asia/china) for the stamps collected in these stores.
 
@@ -35,6 +35,7 @@ See [China on Brick Passport](https://brickstorestamps.com/explore/stores/list/a
 | [LEGO® Store Beijing Xinchenli (Certified Store) (新辰里)](https://brickstorestamps.com/stores/store-c-lego-store-beijing-xinchenli-certified-store-peking) | Beijing | 北京市海淀区学清路甲8号新辰里(学清路店)3F层 | Open | Unknown | – | [map](https://www.openstreetmap.org/?mlat=40.0072&mlon=116.3478#map=17/40.0072/116.3478) |
 | [LEGO® Store Beijing Xisanqi MixC World (Certified Store) (乐高(西三旗万象汇店))](https://brickstorestamps.com/stores/store-c-lego-store-beijing-xisanqi-mixc-world-certified-stor) | Beijing | 北京市海淀区建材城东路28号西三旗万象汇L119A | Open | Yes | – | [map](https://www.openstreetmap.org/?mlat=40.06001&mlon=116.35958#map=17/40.06001/116.35958) |
 | [LEGO® Store Beijing Yizhuang Paradise Walk (Certified Store) (乐高(龙湖北京亦庄天街店))](https://brickstorestamps.com/stores/store-c-lego-store-beijing-yizhuang-paradise-walk-certified-) | Beijing | 北京市大兴区亦庄经济开发区博兴八路与兴海路交叉口龙湖亦庄天街1层1F-21室 | Open | Unknown | – | [map](https://www.openstreetmap.org/?mlat=39.75179&mlon=116.48638#map=17/39.75179/116.48638) |
+| [LEGO® Store BHG Shun Yi Jin Street Mall (北京华联顺义金街购物中心)](https://brickstorestamps.com/stores/store-c-lego-store-bhg-shun-yi-jin-street-mall-peking) | Beijing | F1-43, 8 Xinshun South Street, Shunyi, Beijing, China | Open | Unknown | – | [map](https://www.openstreetmap.org/?mlat=40.1268397&mlon=116.6466154#map=17/40.1268397/116.6466154) |
 | [LEGO® Store BHG Tiantongyuan Mall](https://brickstorestamps.com/stores/store-lego-store-bhg-tiantongyuan-mall) | Beijing | F1-15 BHG Tiantongyuan Mall,, Beijing, China | Open | Unknown | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=39.90571&mlon=116.3913#map=17/39.90571/116.3913) |
 | [LEGO® Store BHG Wanliu Mall (乐高(万柳华联店))](https://brickstorestamps.com/stores/store-lego-store-bhg-wanliu-mall) | Beijing | F1-04, 2 Bagou Road,, Beijing, China | Open | Unknown | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=39.971582&mlon=116.289408#map=17/39.971582/116.289408) |
 | [LEGO® Store CapitaMall Taiyanggong (乐高(太阳宫凯德MALL店))](https://brickstorestamps.com/stores/store-lego-store-capitamall-taiyanggong) | Beijing | 12 Taiyanggong Middle Road, Beijing, China | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=39.970674&mlon=116.441332#map=17/39.970674/116.441332) |
@@ -487,4 +488,4 @@ See [China on Brick Passport](https://brickstorestamps.com/explore/stores/list/a
 | [LEGO® Store Zhuhai Huafa Shangdu (LEGO乐高授权专卖店(华发商都店))](https://brickstorestamps.com/stores/store-lego-store-zhuhai-haufa-shangdu-lego) | Zhuhai | 珠海市香洲区大道华发商都B馆一层B1007A号 | Open | Yes | – | [map](https://www.openstreetmap.org/?mlat=22.2246&mlon=113.5114#map=17/22.2246/113.5114) |
 | [LEGO® Store Zibo MixC (Certified Store) (淄博万象汇)](https://brickstorestamps.com/stores/store-c-lego-store-zibo-mixc-certified-store-zibo) | Zibo | 淄博市张店区万象汇1楼 | Open | Yes | – | [map](https://www.openstreetmap.org/?mlat=36.80137&mlon=118.05501#map=17/36.80137/118.05501) |
 
-Last change 2026-11-23. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
+Last change 2026-11-30. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.

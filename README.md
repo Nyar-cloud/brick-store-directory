@@ -1,10 +1,10 @@
 # Brick Store Directory
 
-An open list of every LEGO® store we know of: **1254 stores** in **59 countries**, 1222 of them open, 2 opening soon, 30 closed.
+An open list of every LEGO® store we know of: **1263 stores** in **59 countries**, 1227 of them open, 3 opening soon, 33 closed.
 
 These are the raw files. The living version, with photos of every stamp, search, a map and the people collecting them, is at [brickstorestamps.com](https://brickstorestamps.com).
 
-Last change **2026-11-23**. The list is rebuilt every Monday; [CHANGELOG.md](CHANGELOG.md) records what moved.
+Last change **2026-11-30**. The list is rebuilt every Monday; [CHANGELOG.md](CHANGELOG.md) records what moved.
 
 ## What is in here
 
@@ -12,7 +12,7 @@ Last change **2026-11-23**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 | --- | --- |
 | [`data/stores.json`](data/stores.json) | All stores, one JSON array, the canonical form |
 | [`data/stores.csv`](data/stores.csv) | The same list as CSV, ready for spreadsheets and My Maps |
-| [`data/stores.geojson`](data/stores.geojson) | The 1247 stores with coordinates, drawn as a map by GitHub itself |
+| [`data/stores.geojson`](data/stores.geojson) | The 1256 stores with coordinates, drawn as a map by GitHub itself |
 | [`stores/`](stores/) | One readable page per country |
 | [`stores/closed.md`](stores/closed.md) | Every store that has shut down, newest first |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed, week by week |
@@ -21,11 +21,11 @@ Last change **2026-11-23**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 
 | Continent | Stores |
 | --- | --- |
-| Europe | 216 |
-| North America | 220 |
+| Europe | 219 |
+| North America | 221 |
 | Central America | 5 |
 | South America | 45 |
-| Asia | 711 |
+| Asia | 716 |
 | Asia/Europe | 15 |
 | Africa | 8 |
 | Oceania | 34 |
@@ -44,30 +44,30 @@ Last change **2026-11-23**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 | [Bulgaria](stores/bulgaria.md) | 1 | 1 | 0 | 0 |
 | [Canada](stores/canada.md) | 18 | 17 | 0 | 1 |
 | [Chile](stores/chile.md) | 10 | 10 | 0 | 0 |
-| [China](stores/china.md) | 480 | 479 | 0 | 1 |
+| [China](stores/china.md) | 481 | 480 | 0 | 1 |
 | [Colombia](stores/colombia.md) | 8 | 8 | 0 | 0 |
 | [Costa Rica](stores/costa-rica.md) | 3 | 3 | 0 | 0 |
-| [Croatia](stores/croatia.md) | 1 | 1 | 0 | 0 |
+| [Croatia](stores/croatia.md) | 2 | 1 | 0 | 1 |
 | [Czechia](stores/czechia.md) | 2 | 2 | 0 | 0 |
 | [Denmark](stores/denmark.md) | 11 | 11 | 0 | 0 |
 | [Ethiopia](stores/ethiopia.md) | 1 | 1 | 0 | 0 |
 | [France](stores/france.md) | 29 | 29 | 0 | 0 |
 | [Germany](stores/germany.md) | 29 | 26 | 0 | 3 |
-| [Greece](stores/greece.md) | 7 | 7 | 0 | 0 |
+| [Greece](stores/greece.md) | 8 | 8 | 0 | 0 |
 | [Hong Kong](stores/hong-kong.md) | 8 | 8 | 0 | 0 |
 | [Hungary](stores/hungary.md) | 3 | 3 | 0 | 0 |
 | [Iceland](stores/iceland.md) | 1 | 1 | 0 | 0 |
-| [India](stores/india.md) | 6 | 6 | 0 | 0 |
+| [India](stores/india.md) | 9 | 8 | 1 | 0 |
 | [Indonesia](stores/indonesia.md) | 26 | 26 | 0 | 0 |
 | [Ireland](stores/ireland.md) | 2 | 2 | 0 | 0 |
 | [Israel](stores/israel.md) | 11 | 11 | 0 | 0 |
-| [Italy](stores/italy.md) | 34 | 33 | 0 | 1 |
+| [Italy](stores/italy.md) | 35 | 33 | 0 | 2 |
 | [Japan](stores/japan.md) | 44 | 42 | 0 | 2 |
 | [Kazakhstan](stores/kazakhstan.md) | 1 | 1 | 0 | 0 |
 | [Kuwait](stores/kuwait.md) | 2 | 2 | 0 | 0 |
 | [Macau](stores/macau.md) | 1 | 1 | 0 | 0 |
 | [Malaysia](stores/malaysia.md) | 30 | 28 | 0 | 2 |
-| [Mexico](stores/mexico.md) | 36 | 36 | 0 | 0 |
+| [Mexico](stores/mexico.md) | 37 | 37 | 0 | 0 |
 | [Netherlands](stores/netherlands.md) | 7 | 7 | 0 | 0 |
 | [New Zealand](stores/new-zealand.md) | 4 | 4 | 0 | 0 |
 | [Panama](stores/panama.md) | 2 | 2 | 0 | 0 |
@@ -90,9 +90,9 @@ Last change **2026-11-23**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 | [Thailand](stores/thailand.md) | 7 | 7 | 0 | 0 |
 | [Turkey](stores/turkey.md) | 15 | 15 | 0 | 0 |
 | [United Arab Emirates](stores/united-arab-emirates.md) | 11 | 11 | 0 | 0 |
-| [United Kingdom](stores/united-kingdom.md) | 36 | 34 | 0 | 2 |
+| [United Kingdom](stores/united-kingdom.md) | 36 | 33 | 0 | 3 |
 | [USA](stores/usa.md) | 166 | 157 | 2 | 7 |
-| [Vietnam](stores/vietnam.md) | 1 | 1 | 0 | 0 |
+| [Vietnam](stores/vietnam.md) | 2 | 2 | 0 | 0 |
 
 ## Fields
 

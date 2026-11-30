@@ -1,6 +1,6 @@
 # LEGO Stores in United Kingdom
 
-36 stores on record, 34 open, 2 closed.
+36 stores on record, 33 open, 3 closed.
 
 See [United Kingdom on Brick Passport](https://brickstorestamps.com/explore/stores/list/europe/united-kingdom) for the stamps collected in these stores.
 
@@ -16,7 +16,7 @@ See [United Kingdom on Brick Passport](https://brickstorestamps.com/explore/stor
 | [LEGO® Store Bluewater](https://brickstorestamps.com/stores/store-lego-store-bluewater) | Dartford | Unit 90, Upper Thames Walk, Greenhithe DA9 9SR, United Kingdom | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=51.439163&mlon=0.270177#map=17/51.439163/0.270177) |
 | [LEGO® Store Edinburgh](https://brickstorestamps.com/stores/store-lego-store-edinburgh) | Edinburgh | St James Centre, Edinburgh EH1 3SR, United Kingdom | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=55.95335&mlon=-3.18837#map=17/55.95335/-3.18837) |
 | [LEGO® Store Glasgow](https://brickstorestamps.com/stores/store-lego-store-glasgow) | Glasgow | 220 Buchanan Street, Glasgow G1 2FF, United Kingdom | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=55.8637787&mlon=-4.2516992#map=17/55.8637787/-4.2516992) |
-| [The LEGO® Giftmas Workshop](https://brickstorestamps.com/stores/store-c-the-lego-giftmas-workshop-glasgow) | Glasgow | Bridge Gardens, 60 Washington Street, Glasgow G3 8AZ, United Kingdom | Pop-up (2026-11-26 to 2026-11-29) | Yes | – | [map](https://www.openstreetmap.org/?mlat=55.85745&mlon=-4.26505#map=17/55.85745/-4.26505) |
+| [The LEGO® Giftmas Workshop](https://brickstorestamps.com/stores/store-c-the-lego-giftmas-workshop-glasgow) | Glasgow | Bridge Gardens, 60 Washington Street, Glasgow G3 8AZ, United Kingdom | Pop-up, ended 2026 | Yes | – | [map](https://www.openstreetmap.org/?mlat=55.85745&mlon=-4.26505#map=17/55.85745/-4.26505) |
 | [LEGO® Store Leeds](https://brickstorestamps.com/stores/store-lego-store-leeds) | Leeds | 311, Trinity Leeds, Albion Street, Leeds LS1 5AT, United Kingdom | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=53.79742&mlon=-1.54379#map=17/53.79742/-1.54379) |
 | [LEGO® Store Liverpool](https://brickstorestamps.com/stores/store-lego-store-liverpool) | Liverpool | 50 South John Street, Liverpool L1 8BJ, United Kingdom | Open | Yes | Build a Minifigure, Minifigure Factory, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=53.40409&mlon=-2.98769#map=17/53.40409/-2.98769) |
 | [LEGO® Store Gatwick N Airport](https://brickstorestamps.com/stores/store-lego-store-gatwick-n-airport) | London | Gatwick Airport, North Terminal, Gatwick (Crawley), United Kingdom | Open | Yes | – | [map](https://www.openstreetmap.org/?mlat=51.50745&mlon=-0.12777#map=17/51.50745/-0.12777) |
@@ -43,4 +43,4 @@ See [United Kingdom on Brick Passport](https://brickstorestamps.com/explore/stor
 | [LEGO® Store Lakeside Shopping Centre](https://brickstorestamps.com/stores/store-lego-store-lakeside-shopping-centre-opening-soon) | West Thurrock | – | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=51.47712&mlon=0.27213#map=17/51.47712/0.27213) |
 | [LEGOLAND Windsor](https://brickstorestamps.com/stores/store-lego-store-legoland-windsor-resort) | Windsor | Winkfield Road, Windsor SL4 4AY, United Kingdom | Open | Yes | Build a Minifigure, Mosaic Maker, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=51.48003&mlon=-0.61257#map=17/51.48003/-0.61257) |
 
-Last change 2026-11-23. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
+Last change 2026-11-30. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.

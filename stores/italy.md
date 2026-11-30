@@ -1,6 +1,6 @@
 # LEGO Stores in Italy
 
-34 stores on record, 33 open, 1 closed.
+35 stores on record, 33 open, 2 closed.
 
 See [Italy on Brick Passport](https://brickstorestamps.com/explore/stores/list/europe/italy) for the stamps collected in these stores.
 
@@ -22,6 +22,7 @@ See [Italy on Brick Passport](https://brickstorestamps.com/explore/stores/list/e
 | [LEGO® Store AIDA Prima](https://brickstorestamps.com/stores/store-lego-store-aida-prima) | Cruise ship | AIDA Cruises, AIDAprima | Open | Yes | Build a Minifigure, Pick a Brick | – |
 | [LEGO® Store Firenze](https://brickstorestamps.com/stores/store-lego-store-firenze) | Florence | VIA DEI CALZAIUOLI 67R - 71R, Firenze 50123, Italy | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=43.7698&mlon=11.25564#map=17/43.7698/11.25564) |
 | [LEGO® Store Genova](https://brickstorestamps.com/stores/store-lego-store-genova) | Genoa | Via Fieschi, 6r, Genova 16121, Italy | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=44.4062564&mlon=8.937419#map=17/44.4062564/8.937419) |
+| [Pop-up Store LEGO® Piazza](https://brickstorestamps.com/stores/store-c-lego-piazza-lucca) | Lucca | Piazza San Romano, 55100 Lucca LU, Italy | Pop-up, ended 2026 | Yes | – | [map](https://www.openstreetmap.org/?mlat=43.8402&mlon=10.5057#map=17/43.8402/10.5057) |
 | [LEGO® Store CC Campania](https://brickstorestamps.com/stores/store-lego-store-cc-campania) | Marcianise | Località Aurno, 87, Marcianise 81025, Italy | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=41.005702&mlon=14.325343#map=17/41.005702/14.325343) |
 | [LEGO® Store CC Nave de Vero](https://brickstorestamps.com/stores/store-lego-store-cc-nave-de-vero) | Marghera | Via Pietro Arduino 20, Marghera 30175, Italy | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=45.4584613&mlon=12.2136368#map=17/45.4584613/12.2136368) |
 | [LEGO® Store CC Il Centro Carugate](https://brickstorestamps.com/stores/store-lego-store-cc-il-centro-carugate) | Milan | Strada Provinciale 208 2, Carugate 20061, Italy | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=45.550453&mlon=9.33149#map=17/45.550453/9.33149) |
@@ -41,4 +42,4 @@ See [Italy on Brick Passport](https://brickstorestamps.com/explore/stores/list/e
 | [LEGO® Store Torino Via Roma](https://brickstorestamps.com/stores/store-lego-store-torino-via-roma) | Turin | Via Roma 367, Torino 10123, Italy | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=45.0643532&mlon=7.6803301#map=17/45.0643532/7.6803301) |
 | [LEGO® Store Verona](https://brickstorestamps.com/stores/store-lego-store-verona) | Verona | Via delle Nazioni 1, Verona 37135, Italy | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=45.40155&mlon=10.973205#map=17/45.40155/10.973205) |
 
-Last change 2026-11-23. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
+Last change 2026-11-30. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.

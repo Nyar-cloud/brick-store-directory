@@ -3310,6 +3310,34 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     116.6466154,
+     40.1268397
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-store-bhg-shun-yi-jin-street-mall-peking",
+    "name": "LEGO® Store BHG Shun Yi Jin Street Mall",
+    "name_local": "北京华联顺义金街购物中心",
+    "city": "Beijing",
+    "country": "China",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": null,
+    "closed_on": null,
+    "stamps": "unknown",
+    "address": "F1-43, 8 Xinshun South Street, Shunyi, Beijing, China",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-store-bhg-shun-yi-jin-street-mall-peking"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      116.3913,
      39.90571
     ]
@@ -16246,6 +16274,34 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     16.4840225,
+     43.5191122
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-certified-store-mall-of-split-split",
+    "name": "LEGO® Certified Store Mall of Split",
+    "name_local": null,
+    "city": "Split",
+    "country": "Croatia",
+    "type": "closed",
+    "closed_year": 2021,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": "2015-10-06",
+    "closed_on": null,
+    "stamps": "unknown",
+    "address": "Mall of Split, Ulica Josipa Jovića 93, Split 21000, Croatia",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-certified-store-mall-of-split-split"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      15.9359575,
      45.7698696
     ]
@@ -18194,7 +18250,7 @@
     "opening_date": null,
     "opened": "2003-04-03",
     "closed_on": "2021-10-06",
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "Centroallee 228, Oberhausen 46047, Germany",
     "phone": null,
     "services": null,
@@ -18311,6 +18367,34 @@
     "phone": "210 2250225",
     "services": null,
     "url": "https://brickstorestamps.com/stores/store-lego-certified-store-athens-metro-mall"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.73318,
+     37.97497
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-certified-store-syntagma-athen",
+    "name": "LEGO® Certified Store Syntagma",
+    "name_local": null,
+    "city": "Athens",
+    "country": "Greece",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": "2026-11-21",
+    "closed_on": null,
+    "stamps": "yes",
+    "address": "Mitropoleos 7 & Nikis 14, Syntagma, Athen 10557, Greece",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-certified-store-syntagma-athen"
    }
   },
   {
@@ -18850,6 +18934,34 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     77.6966474,
+     12.9977264
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-certified-store-phoenix-marketcity-bengaluru-be",
+    "name": "LEGO® Certified Store Phoenix Marketcity Bengaluru",
+    "name_local": null,
+    "city": "Bengaluru",
+    "country": "India",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": null,
+    "closed_on": null,
+    "stamps": "unknown",
+    "address": "Exclusive Store No G14, Phoenix Marketcity Mall, Mahadevapura, Bengaluru 560048, India",
+    "phone": "+91 80714 04566",
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-certified-store-phoenix-marketcity-bengaluru-be"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      77.59008,
      12.97679
     ]
@@ -18962,6 +19074,34 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     78.3866982,
+     17.4345546
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-certified-store-inorbit-mall-hyderabad-hyderaba",
+    "name": "LEGO® Certified Store Inorbit Mall Hyderabad",
+    "name_local": null,
+    "city": "Hyderabad",
+    "country": "India",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": null,
+    "closed_on": null,
+    "stamps": "unknown",
+    "address": "Exclusive Store No G1/26A, Inorbit Mall, Madhapur, Hyderabad 500081, India",
+    "phone": "+91 80714 40727",
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-certified-store-inorbit-mall-hyderabad-hyderaba"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      72.8692,
      19.055
     ]
@@ -18983,6 +19123,34 @@
     "phone": null,
     "services": null,
     "url": "https://brickstorestamps.com/stores/store-lego-certified-store-r-city-mall-ghatkopar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.1547579,
+     28.5411684
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-certified-store-ambience-mall-delhi-new-delhi",
+    "name": "LEGO® Certified Store Ambience Mall Delhi",
+    "name_local": null,
+    "city": "New Delhi",
+    "country": "India",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": true,
+    "opening_date": "2026-12-04",
+    "opened": null,
+    "closed_on": null,
+    "stamps": "unknown",
+    "address": "Ambience Mall, 2 Nelson Mandela Marg, Vasant Kunj, New Delhi 110070, India",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-certified-store-ambience-mall-delhi-new-delhi"
    }
   },
   {
@@ -20467,6 +20635,34 @@
     "phone": "010 570 2439",
     "services": "bam, pab",
     "url": "https://brickstorestamps.com/stores/store-lego-store-genova"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.5057,
+     43.8402
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-piazza-lucca",
+    "name": "Pop-up Store LEGO® Piazza",
+    "name_local": null,
+    "city": "Lucca",
+    "country": "Italy",
+    "type": "popup",
+    "closed_year": 2026,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": null,
+    "closed_on": null,
+    "stamps": "yes",
+    "address": "Piazza San Romano, 55100 Lucca LU, Italy",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-piazza-lucca"
    }
   },
   {
@@ -23374,7 +23570,7 @@
     "opening_date": null,
     "opened": null,
     "closed_on": null,
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "Blvd. Gral. Marcelino García Barragán 1828, Guadalajara 44840, Mexico",
     "phone": null,
     "services": "bam, pab",
@@ -23575,6 +23771,34 @@
     "phone": null,
     "services": "bam, pab",
     "url": "https://brickstorestamps.com/stores/store-lego-store-metepec-town-square"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -99.2022744,
+     19.4389154
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-store-antara-mexiko-stadt",
+    "name": "LEGO® Store Antara",
+    "name_local": null,
+    "city": "Mexico City",
+    "country": "Mexico",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": null,
+    "closed_on": null,
+    "stamps": "yes",
+    "address": "Antara Fashion Hall, Av. Ejército Nacional Mexicano 843-B, Granada, Miguel Hidalgo, Ciudad de México 11520, Mexico",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-store-antara-mexiko-stadt"
    }
   },
   {
@@ -26006,7 +26230,7 @@
     "opening_date": null,
     "opened": null,
     "closed_on": null,
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "Eastern Ring Branch Rd, Riyadh 12483, Saudi Arabia",
     "phone": "+966 11 240 1101",
     "services": "bam, pab",
@@ -26034,7 +26258,7 @@
     "opening_date": null,
     "opened": null,
     "closed_on": null,
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "Exit 9, Al Imam Saud Ibn Abdul Aziz Branch Rd, Al Mughrizat, Riyadh 12483, Saudi Arabia",
     "phone": "+966 11 210 5388",
     "services": "bam, pab",
@@ -29669,7 +29893,7 @@
     "city": "Glasgow",
     "country": "United Kingdom",
     "type": "popup",
-    "closed_year": null,
+    "closed_year": 2026,
     "upcoming": false,
     "opening_date": null,
     "opened": null,
@@ -34915,6 +35139,34 @@
     "phone": null,
     "services": "bam, pab",
     "url": "https://brickstorestamps.com/stores/store-lego-store-paradise-hcm-cit"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.7005346,
+     10.77315
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-store-takashimaya-ho-chi-minh-city-ho-chi-minh-",
+    "name": "LEGO® Store Takashimaya Ho Chi Minh City",
+    "name_local": null,
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": null,
+    "closed_on": null,
+    "stamps": "unknown",
+    "address": "Takashimaya, Saigon Centre, 92-94 Nam Kỳ Khởi Nghĩa, Bến Nghé, Quận 1, Ho-Chi-Minh-Stadt, Vietnam",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-store-takashimaya-ho-chi-minh-city-ho-chi-minh-"
    }
   }
  ]
