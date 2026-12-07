@@ -1,6 +1,6 @@
 # LEGO Stores in India
 
-9 stores on record, 8 open, 1 opening soon.
+9 stores on record, 9 open.
 
 See [India on Brick Passport](https://brickstorestamps.com/explore/stores/list/asia/india) for the stamps collected in these stores.
 
@@ -14,6 +14,6 @@ See [India on Brick Passport](https://brickstorestamps.com/explore/stores/list/a
 | [LEGO® Store - Ambience Mall Gurugram](https://brickstorestamps.com/stores/store-lego-store-ambience-mall-gurugram) | Gurugram | Shop No G46 , Ambience Mall , Ambience Island, DLF Phase 3, Gurugram 122002, India | Open | Unknown | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=28.46461&mlon=77.02992#map=17/28.46461/77.02992) |
 | [LEGO® Certified Store Inorbit Mall Hyderabad](https://brickstorestamps.com/stores/store-c-lego-certified-store-inorbit-mall-hyderabad-hyderaba) | Hyderabad | Exclusive Store No G1/26A, Inorbit Mall, Madhapur, Hyderabad 500081, India | Open | Unknown | – | [map](https://www.openstreetmap.org/?mlat=17.4345546&mlon=78.3866982#map=17/17.4345546/78.3866982) |
 | [LEGO® Certified Store R City Mall (Ghatkopar)](https://brickstorestamps.com/stores/store-lego-certified-store-r-city-mall-ghatkopar) | Mumbai | R City Mall, Ground Floor, LBS Road, Amrut Nagar, Ghatkopar West, Mumbai 400086, India | Open | Yes | – | [map](https://www.openstreetmap.org/?mlat=19.055&mlon=72.8692#map=17/19.055/72.8692) |
-| [LEGO® Certified Store Ambience Mall Delhi](https://brickstorestamps.com/stores/store-c-lego-certified-store-ambience-mall-delhi-new-delhi) | New Delhi | Ambience Mall, 2 Nelson Mandela Marg, Vasant Kunj, New Delhi 110070, India | Opens 4 December 2026 | Unknown | – | [map](https://www.openstreetmap.org/?mlat=28.5411684&mlon=77.1547579#map=17/28.5411684/77.1547579) |
+| [LEGO® Certified Store Ambience Mall Delhi](https://brickstorestamps.com/stores/store-c-lego-certified-store-ambience-mall-delhi-new-delhi) | New Delhi | Ambience Mall, 2 Nelson Mandela Marg, Vasant Kunj, New Delhi 110070, India | Open since 2026-12-04 | Yes | – | [map](https://www.openstreetmap.org/?mlat=28.5411684&mlon=77.1547579#map=17/28.5411684/77.1547579) |
 
-Last change 2026-11-30. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
+Last change 2026-12-07. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.

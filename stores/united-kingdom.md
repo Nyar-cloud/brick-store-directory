@@ -1,6 +1,6 @@
 # LEGO Stores in United Kingdom
 
-36 stores on record, 33 open, 3 closed.
+36 stores on record, 32 open, 4 closed.
 
 See [United Kingdom on Brick Passport](https://brickstorestamps.com/explore/stores/list/europe/united-kingdom) for the stamps collected in these stores.
 
@@ -32,7 +32,7 @@ See [United Kingdom on Brick Passport](https://brickstorestamps.com/explore/stor
 | [LEGO® Store Manchester - Trafford Centre](https://brickstorestamps.com/stores/store-lego-store-manchester-trafford-centre) | Manchester | The Trafford Centre, Trafford Park, Stretford, Manchester M17 8AA, United Kingdom | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=53.44246&mlon=-2.23245#map=17/53.44246/-2.23245) |
 | [LEGO® Store Manchester - Trafford Palazzo - Discovery Center](https://brickstorestamps.com/stores/store-lego-store-manchester-trafford-palazzo-discovery-center) | Manchester | Trafford Palazzo, Manchester M17 8AS, United Kingdom | Open | Yes | – | [map](https://www.openstreetmap.org/?mlat=53.44246&mlon=-2.23245#map=17/53.44246/-2.23245) |
 | [LEGO® Store Manchester Airport](https://brickstorestamps.com/stores/store-lego-store-manchester-airport) | Manchester | Manchester Airport, Terminal 2, United Kingdom | Open | Yes | – | [map](https://www.openstreetmap.org/?mlat=53.44246&mlon=-2.23245#map=17/53.44246/-2.23245) |
-| [The LEGO® Giftmas Workshop](https://brickstorestamps.com/stores/store-c-the-lego-giftmas-workshop-manchester) | Manchester | Engine Hall, People's History Museum, Left Bank, Spinningfields, Manchester M3 3ER, United Kingdom | Pop-up (2026-12-03 to 2026-12-06) | Yes | – | [map](https://www.openstreetmap.org/?mlat=53.48125&mlon=-2.25365#map=17/53.48125/-2.25365) |
+| [The LEGO® Giftmas Workshop](https://brickstorestamps.com/stores/store-c-the-lego-giftmas-workshop-manchester) | Manchester | Engine Hall, People's History Museum, Left Bank, Spinningfields, Manchester M3 3ER, United Kingdom | Pop-up, ended 2026 | Yes | – | [map](https://www.openstreetmap.org/?mlat=53.48125&mlon=-2.25365#map=17/53.48125/-2.25365) |
 | [LEGO® Store Milton Keynes](https://brickstorestamps.com/stores/store-lego-store-milton-keynes) | Milton Keynes | 33 Midsummer Place, Milton Keynes MK9 3GB, United Kingdom | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=52.04065&mlon=-0.75941#map=17/52.04065/-0.75941) |
 | [LEGO® Store Newcastle](https://brickstorestamps.com/stores/store-lego-store-newcastle-metrocenter) | Newcastle upon Tyne | Lower Red Mall, Metrocentre, Gateshead NE11 9YG, United Kingdom | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=54.9576787&mlon=-1.6684888#map=17/54.9576787/-1.6684888) |
 | [LEGO® Store Norfolk, Chantry Place](https://brickstorestamps.com/stores/store-lego-store-norfolk-chantry-place-opening-soon) | Norwich | – | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=52.62856&mlon=1.2924#map=17/52.62856/1.2924) |
@@ -43,4 +43,4 @@ See [United Kingdom on Brick Passport](https://brickstorestamps.com/explore/stor
 | [LEGO® Store Lakeside Shopping Centre](https://brickstorestamps.com/stores/store-lego-store-lakeside-shopping-centre-opening-soon) | West Thurrock | – | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=51.47712&mlon=0.27213#map=17/51.47712/0.27213) |
 | [LEGOLAND Windsor](https://brickstorestamps.com/stores/store-lego-store-legoland-windsor-resort) | Windsor | Winkfield Road, Windsor SL4 4AY, United Kingdom | Open | Yes | Build a Minifigure, Mosaic Maker, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=51.48003&mlon=-0.61257#map=17/51.48003/-0.61257) |
 
-Last change 2026-11-30. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
+Last change 2026-12-07. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.

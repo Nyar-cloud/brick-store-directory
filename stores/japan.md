@@ -1,6 +1,6 @@
 # LEGO Stores in Japan
 
-44 stores on record, 42 open, 2 closed.
+45 stores on record, 43 open, 2 closed.
 
 See [Japan on Brick Passport](https://brickstorestamps.com/explore/stores/list/asia/japan) for the stamps collected in these stores.
 
@@ -28,8 +28,9 @@ See [Japan on Brick Passport](https://brickstorestamps.com/explore/stores/list/a
 | [LEGOLAND Japan](https://brickstorestamps.com/stores/store-legoland-japan) | Nagoya | – | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=35.1851&mlon=136.89984#map=17/35.1851/136.89984) |
 | [LEGO® Store Narita Airport](https://brickstorestamps.com/stores/store-lego-store-narita-airport) | Narita | 三里塚御料牧場1‐1 成田空港第1ターミナル中央ビル新館4F, 千葉県成田市 282-0011, Japan | Open since 2019-12-13 | Yes | – | [map](https://www.openstreetmap.org/?mlat=35.77677&mlon=140.31834#map=17/35.77677/140.31834) |
 | [LEGO® Store Okazaki](https://brickstorestamps.com/stores/store-lego-store-okazaki) | Okazaki | 戸崎町字外山38-5 イオンモール岡崎 3階, 愛知県岡崎市 444-0840, Japan | Open since 2023-03-18 | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=34.95488&mlon=137.17282#map=17/34.95488/137.17282) |
+| [LEGO® Store Osaka LUCUA SOUTH](https://brickstorestamps.com/stores/store-c-lego-store-osaka-lucua-south-osaka) | Osaka | LUCUA SOUTH, 3-1-1 Umeda, Kita-ku, Osaka, Japan | Open since 2026-11-24 | Unknown | – | [map](https://www.openstreetmap.org/?mlat=34.7036&mlon=135.4955#map=17/34.7036/135.4955) |
 | [LEGO® Store Shinsaibashi](https://brickstorestamps.com/stores/store-lego-store-shinsaibashi) | Osaka | 中央区心斎橋筋１丁目８-３ 心斎橋PARCO6F, 大阪府大阪市 542-0085, Japan | Open since 2020-11-20 | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=34.67565219&mlon=135.5004412#map=17/34.67565219/135.5004412) |
-| [LEGO® Store Umeda](https://brickstorestamps.com/stores/store-lego-store-umeda) | Osaka | 北区芝田１‐１‐3 阪急三番街 1階, 大阪府大阪市 530-0012, Japan | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=34.7062177&mlon=135.4979606#map=17/34.7062177/135.4979606) |
+| [LEGO® Store Umeda](https://brickstorestamps.com/stores/store-lego-store-umeda) | Osaka | 北区芝田１‐１‐3 阪急三番街 1階, 大阪府大阪市 530-0012, Japan | Open since 2017-04-27 | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=34.7062177&mlon=135.4979606#map=17/34.7062177/135.4979606) |
 | [LEGOLAND Discovery Centre Osaka](https://brickstorestamps.com/stores/store-legoland-discovery-centre-osaka) | Osaka | – | Open | Yes | – | [map](https://www.openstreetmap.org/?mlat=34.69376&mlon=135.50145#map=17/34.69376/135.50145) |
 | [LEGO® Store Hokuriku Oyabe](https://brickstorestamps.com/stores/store-lego-store-hokuriku-oyabe) | Oyabe | 西中野972-1 三井アウトレットパーク北陸小矢部 2013区画, 富山県小矢部市 932-0035, Japan | Open since 2022-01 | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=36.689217&mlon=136.881256#map=17/36.689217/136.881256) |
 | [LEGO® Store Shiga Ryuo](https://brickstorestamps.com/stores/store-lego-store-shiga-ryuo) | Ryuo | 竜王町薬師砂山1178-694 三井アウトレットパーク滋賀竜王 253-03, 滋賀県蒲生郡 520-2551, Japan | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=35.0600702&mlon=136.1002836#map=17/35.0600702/136.1002836) |
@@ -51,4 +52,4 @@ See [Japan on Brick Passport](https://brickstorestamps.com/explore/stores/list/a
 | [LEGO® Store Yokohama Bayside](https://brickstorestamps.com/stores/store-lego-store-yokohama-bayside) | Yokohama | 金沢区白帆5－2 三井アウトレットパーク 横浜ベイサイド 10530, 神奈川県横浜市 236-0007, Japan | Open | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=35.3800788&mlon=139.644941#map=17/35.3800788/139.644941) |
 | [LEGO® Store Yokohama Landmark Plaza](https://brickstorestamps.com/stores/store-lego-store-yokohama-landmark-plaza) | Yokohama | 西区みなとみらい2-2-1 横浜ランドマークプラザ2F, 神奈川県横浜市 220-0012, Japan | Open since 2018-10-19 | Yes | Build a Minifigure, Pick a Brick | [map](https://www.openstreetmap.org/?mlat=35.45555997&mlon=139.6319929#map=17/35.45555997/139.6319929) |
 
-Last change 2026-11-30. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
+Last change 2026-12-07. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
