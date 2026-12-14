@@ -1,10 +1,10 @@
 # Brick Store Directory
 
-An open list of every LEGO® store we know of: **1269 stores** in **60 countries**, 1228 of them open, 4 opening soon, 37 closed.
+An open list of every LEGO® store we know of: **1270 stores** in **60 countries**, 1229 of them open, 4 opening soon, 37 closed.
 
 These are the raw files. The living version, with photos of every stamp, search, a map and the people collecting them, is at [brickstorestamps.com](https://brickstorestamps.com).
 
-Last change **2026-12-07**. The list is rebuilt every Monday; [CHANGELOG.md](CHANGELOG.md) records what moved.
+Last change **2026-12-14**. The list is rebuilt every Monday; [CHANGELOG.md](CHANGELOG.md) records what moved.
 
 ## What is in here
 
@@ -12,7 +12,7 @@ Last change **2026-12-07**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 | --- | --- |
 | [`data/stores.json`](data/stores.json) | All stores, one JSON array, the canonical form |
 | [`data/stores.csv`](data/stores.csv) | The same list as CSV, ready for spreadsheets and My Maps |
-| [`data/stores.geojson`](data/stores.geojson) | The 1262 stores with coordinates, drawn as a map by GitHub itself |
+| [`data/stores.geojson`](data/stores.geojson) | The 1263 stores with coordinates, drawn as a map by GitHub itself |
 | [`stores/`](stores/) | One readable page per country |
 | [`stores/closed.md`](stores/closed.md) | Every store that has shut down, newest first |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed, week by week |
@@ -25,7 +25,7 @@ Last change **2026-12-07**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 | North America | 223 |
 | Central America | 5 |
 | South America | 45 |
-| Asia | 717 |
+| Asia | 718 |
 | Asia/Europe | 15 |
 | Africa | 8 |
 | Oceania | 34 |
@@ -61,7 +61,7 @@ Last change **2026-12-07**. The list is rebuilt every Monday; [CHANGELOG.md](CHA
 | [India](stores/india.md) | 9 | 9 | 0 | 0 |
 | [Indonesia](stores/indonesia.md) | 26 | 26 | 0 | 0 |
 | [Ireland](stores/ireland.md) | 2 | 2 | 0 | 0 |
-| [Israel](stores/israel.md) | 11 | 11 | 0 | 0 |
+| [Israel](stores/israel.md) | 12 | 12 | 0 | 0 |
 | [Italy](stores/italy.md) | 36 | 33 | 0 | 3 |
 | [Japan](stores/japan.md) | 45 | 43 | 0 | 2 |
 | [Kazakhstan](stores/kazakhstan.md) | 1 | 1 | 0 | 0 |

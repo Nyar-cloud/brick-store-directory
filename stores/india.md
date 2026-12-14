@@ -16,4 +16,4 @@ See [India on Brick Passport](https://brickstorestamps.com/explore/stores/list/a
 | [LEGO® Certified Store R City Mall (Ghatkopar)](https://brickstorestamps.com/stores/store-lego-certified-store-r-city-mall-ghatkopar) | Mumbai | R City Mall, Ground Floor, LBS Road, Amrut Nagar, Ghatkopar West, Mumbai 400086, India | Open | Yes | – | [map](https://www.openstreetmap.org/?mlat=19.055&mlon=72.8692#map=17/19.055/72.8692) |
 | [LEGO® Certified Store Ambience Mall Delhi](https://brickstorestamps.com/stores/store-c-lego-certified-store-ambience-mall-delhi-new-delhi) | New Delhi | Ambience Mall, 2 Nelson Mandela Marg, Vasant Kunj, New Delhi 110070, India | Open since 2026-12-04 | Yes | – | [map](https://www.openstreetmap.org/?mlat=28.5411684&mlon=77.1547579#map=17/28.5411684/77.1547579) |
 
-Last change 2026-12-07. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
+Last change 2026-12-14. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.

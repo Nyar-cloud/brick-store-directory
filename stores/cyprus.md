@@ -6,6 +6,6 @@ See [Cyprus on Brick Passport](https://brickstorestamps.com/explore/stores/list/
 
 | Store | City | Address | Status | Stamps | Services | Map |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LEGO® Store Mall of Cyprus](https://brickstorestamps.com/stores/store-c-lego-store-mall-of-cyprus-nikosia) | Nicosia | Mall of Cyprus, Verginas 3, Strovolos 2025, Nicosia, Cyprus | Open since 2026-12-05 | Unknown | – | [map](https://www.openstreetmap.org/?mlat=35.1416&mlon=33.3735#map=17/35.1416/33.3735) |
+| [LEGO® Store Mall of Cyprus](https://brickstorestamps.com/stores/store-c-lego-store-mall-of-cyprus-nikosia) | Nicosia | Mall of Cyprus, Verginas 3, Strovolos 2025, Nicosia, Cyprus | Open since 2026-12-05 | Yes | – | [map](https://www.openstreetmap.org/?mlat=35.1416&mlon=33.3735#map=17/35.1416/33.3735) |
 
-Last change 2026-12-07. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.
+Last change 2026-12-14. Corrections and new stores: please [open an issue](https://github.com/Nyar-cloud/brick-store-directory/issues/new/choose), the files here are overwritten on every run.

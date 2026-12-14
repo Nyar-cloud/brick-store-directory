@@ -16374,7 +16374,7 @@
     "opening_date": null,
     "opened": "2026-12-05",
     "closed_on": null,
-    "stamps": "unknown",
+    "stamps": "yes",
     "address": "Mall of Cyprus, Verginas 3, Strovolos 2025, Nicosia, Cyprus",
     "phone": null,
     "services": null,
@@ -20159,6 +20159,34 @@
     "phone": null,
     "services": null,
     "url": "https://brickstorestamps.com/stores/store-lego-store-shivat-hakochavim-herzliya"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.86551,
+     32.09332
+    ]
+   },
+   "properties": {
+    "id": "store-c-lego-store-ofer-grand-mall-petah-tikva-petach-tikwa",
+    "name": "LEGO® Store Ofer Grand Mall Petah Tikva",
+    "name_local": null,
+    "city": "Petah Tikva",
+    "country": "Israel",
+    "type": "official",
+    "closed_year": null,
+    "upcoming": false,
+    "opening_date": null,
+    "opened": "2026-10-15",
+    "closed_on": null,
+    "stamps": "yes",
+    "address": "Grand Mall, Ze'ev Jabotinsky St 72, Petah Tikva, Israel",
+    "phone": null,
+    "services": null,
+    "url": "https://brickstorestamps.com/stores/store-c-lego-store-ofer-grand-mall-petah-tikva-petach-tikwa"
    }
   },
   {
